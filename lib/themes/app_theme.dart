@@ -1,0 +1,92 @@
+import 'package:flutter/material.dart';
+import '../models/app_colors.dart';
+
+class AppTheme {
+  static ThemeData get lightTheme {
+    return ThemeData(
+      fontFamily: 'Inter',
+      useMaterial3: true,
+      primaryColor: AppColors.primary,
+      colorScheme: ColorScheme.light(
+        primary: AppColors.primary,
+        onPrimary: AppColors.onPrimary,
+        secondary: AppColors.secondary,
+        onSecondary: AppColors.onSecondary,
+        error: AppColors.error,
+        onError: AppColors.onError,
+        surface: AppColors.surface,
+        onSurface: AppColors.onSurface,
+        surfaceContainerHighest: AppColors.surfaceContainerHighest,
+        surfaceContainerLow: AppColors.surfaceContainerLow,
+        surfaceContainerLowest: AppColors.surfaceContainerLowest,
+        surfaceContainer: AppColors.surfaceContainer,
+        surfaceDim: AppColors.surfaceDim,
+        surfaceBright: AppColors.surfaceBright,
+        outline: AppColors.outline,
+        outlineVariant: AppColors.outlineVariant,
+        primaryContainer: AppColors.primaryContainer,
+        onPrimaryContainer: AppColors.onPrimaryContainer,
+        secondaryContainer: AppColors.secondaryContainer,
+        onSecondaryContainer: AppColors.onSecondaryContainer,
+        tertiary: AppColors.tertiary,
+        onTertiary: AppColors.onTertiary,
+        tertiaryContainer: AppColors.tertiaryContainer,
+        onTertiaryContainer: AppColors.onTertiaryContainer,
+        inverseSurface: AppColors.inverseSurface,
+        //inverseOnSurface: AppColors.inverseOnSurface,
+        inversePrimary: AppColors.inversePrimary,
+        surfaceTint: AppColors.surfaceTint,
+        surfaceVariant: AppColors.surfaceVariant,
+        onSurfaceVariant: AppColors.onSurfaceVariant,
+      ),
+      scaffoldBackgroundColor: AppColors.background,
+      textTheme: const TextTheme(
+        headlineLarge: TextStyle(
+          fontSize: 32,
+          fontWeight: FontWeight.w600,
+          letterSpacing: -0.01,
+          height: 1.25,
+          color: AppColors.onSurface,
+          fontFamily: 'Inter',
+        ),
+        headlineMedium: TextStyle(
+          fontSize: 24,
+          fontWeight: FontWeight.w600,
+          height: 1.33,
+          color: AppColors.onSurface,
+          fontFamily: 'Inter',
+        ),
+        bodyLarge: TextStyle(
+          fontSize: 18,
+          fontWeight: FontWeight.w400,
+          height: 1.56,
+          color: AppColors.onSurface,
+          fontFamily: 'Inter',
+        ),
+        bodyMedium: TextStyle(
+          fontSize: 16,
+          fontWeight: FontWeight.w400,
+          height: 1.5,
+          color: AppColors.onSurface,
+          fontFamily: 'Inter',
+        ),
+        labelLarge: TextStyle(
+          fontSize: 14,
+          fontWeight: FontWeight.w500,
+          letterSpacing: 0.01,
+          height: 1.43,
+          color: AppColors.onSurfaceVariant,
+          fontFamily: 'Inter',
+        ),
+        labelMedium: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w600,
+          letterSpacing: 0.04,
+          height: 1.33,
+          color: AppColors.onSurfaceVariant,
+          fontFamily: 'Inter',
+        ),
+      ),
+    );
+  }
+}
